@@ -128,8 +128,8 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <rect class="bar" style="animation-delay:3.01s" x="810.5" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:3.04s" x="820.3" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:3.07s" x="830.1" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
-<rect class="bar" style="animation-delay:3.10s" x="839.9" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
-<rect class="bar" style="animation-delay:3.13s" x="849.7" y="478.0" width="6.8" height="228.0" rx="1.5" fill="#56d364"/>
+<rect class="bar" style="animation-delay:3.10s" x="839.9" y="478.0" width="6.8" height="228.0" rx="1.5" fill="#56d364"/>
+<rect class="bar" style="animation-delay:3.13s" x="849.7" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:3.16s" x="859.5" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:3.19s" x="869.3" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:3.22s" x="879.1" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
