@@ -110,7 +110,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="fade" style="animation-delay:2.26s"><text x="662" y="366" font-size="12" fill="#7d8590"><tspan fill="#3fb950">$</tspan> best day</text><text x="662" y="406" font-size="34" font-weight="700" fill="#e6edf3">10<tspan font-size="14" font-weight="400" fill="#7d8590"> contributions</tspan></text><text x="662" y="424" font-size="11" fill="#484f58">Oct 18, 2026</text></g>
 <text class="fade" style="animation-delay:2.46s" x="662" y="460" font-size="12" fill="#7d8590"><tspan fill="#3fb950">$</tspan> activity --last 30d</text>
 <line x1="662" y1="706.5" x2="956" y2="706.5" stroke="#30363d"/>
-<rect class="bar" style="animation-delay:2.56s" x="663.5" y="478.0" width="6.8" height="228.0" rx="1.5" fill="#56d364"/>
+<rect class="bar" style="animation-delay:2.56s" x="663.5" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:2.59s" x="673.3" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:2.62s" x="683.1" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
 <rect class="bar" style="animation-delay:2.65s" x="692.9" y="703.0" width="6.8" height="3.0" rx="1.5" fill="#161b22"/>
